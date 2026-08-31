@@ -1,0 +1,14 @@
+{
+  "empresa": "Metalmecánica Demo S.L.",
+  "año": 2025,
+  "combustión": [
+    {"tipo": "gasoil_c", "unidad": "litros", "cantidad": 12000, "nota": "caldera + maquinaria"},
+    {"tipo": "gas_natural", "unidad": "kwh_pcs", "cantidad": 40000, "nota": "hornos"}
+  ],
+  "flota": [
+    {"tipo": "gasoil_a", "unidad": "litros", "cantidad": 3500, "nota": "flota diésel (2 furgones + 1 pick-up)"}
+  ],
+  "frio": [
+    {"gas": "r410a", "fugas_pct": 10, "carga_kg": 50 }
+  ]
+}
